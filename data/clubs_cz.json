@@ -40,11 +40,6 @@
 "city": "Kladno"
 },
 {
-"id": "20302",
-"n": "Prac. zálohy Kladno",
-"city": "Kladno"
-},
-{
 "id": "20305",
 "n": "HK LEV Slaný",
 "city": "Slaný"
@@ -136,7 +131,7 @@
 },
 {
 "id": "40303",
-"n": "HC Energie Karlovy Vary",
+"n": "BYD Energie Karlovy Vary",
 "city": "Karlovy Vary"
 },
 {
@@ -455,11 +450,6 @@
 "city": "Olomouc"
 },
 {
-"id": "80504",
-"n": "TJ HC Šternberk",
-"city": "Šternberk"
-},
-{
 "id": "80507",
 "n": "HC Uničov",
 "city": "Uničov"
@@ -700,11 +690,6 @@
 "city": "Opava 1"
 },
 {
-"id": "30407",
-"n": "HC Pumy Agrostroj Pelhřimov",
-"city": "Pelhřimov"
-},
-{
 "id": "70122",
 "n": "SKMB Boskovice z.s.",
 "city": "Boskovice"
@@ -735,11 +720,6 @@
 "city": "Říčany"
 },
 {
-"id": "30319",
-"n": "Vajgar Jindřichův Hradec",
-"city": "Jindřichův Hradec"
-},
-{
 "id": "80311",
 "n": "HC Vlci Český Těšín",
 "city": "Český Těšín"
@@ -768,11 +748,6 @@
 "id": "70322",
 "n": "HC Mystery Kuřim z.s.",
 "city": "Kuřim"
-},
-{
-"id": "70504",
-"n": "Tigers Zlín",
-"city": "Zlín"
 },
 {
 "id": "80315",
@@ -828,5 +803,70 @@
 "id": "30307",
 "n": "Jiskra Třeboň oddíl ledního hokeje",
 "city": "Třeboň"
+},
+{
+"id": "20210",
+"n": "HC Cvočkaři Hořovice",
+"city": "Hořovice"
+},
+{
+"id": "m-pribram99",
+"n": "HK Příbram 99",
+"city": "Příbram"
+},
+{
+"id": "m-zabonosy",
+"n": "HC Žabonosy",
+"city": "Kolín"
+},
+{
+"id": "m-krnov",
+"n": "HK Krnov",
+"city": "Krnov"
+},
+{
+"id": "m-orlova",
+"n": "MHK Slovan Orlová",
+"city": "Orlová-Lutyně"
+},
+{
+"id": "70705",
+"n": "SK Telč",
+"city": "Telč"
+},
+{
+"id": "40701",
+"n": "HC Apollo Plzeň",
+"city": "Plzeň"
+},
+{
+"id": "m-hluboka",
+"n": "TJ Hluboká nad Vltavou",
+"city": "Hluboká nad Vltavou"
+},
+{
+"id": "m-radomysl",
+"n": "Sokol Radomyšl",
+"city": "Písek"
+},
+{
+"id": "m-breclav",
+"n": "HC Lvi Břeclav",
+"city": "Břeclav"
+},
+{
+"id": "m-vyskov",
+"n": "HC Žraloci Vyškov",
+"city": "Vyškov"
+},
+{
+"id": "m-jaromer",
+"n": "HC Jaroměř",
+"city": "Jaroměř"
+},
+{
+"id": "m-jicin",
+"n": "HC Stavební stroje Jičín",
+"city": "Jičín"
 }
 ]
