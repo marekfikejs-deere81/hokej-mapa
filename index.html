@@ -1691,11 +1691,12 @@ function popup(c){
   return h;
 }
 const markers={};
+const PTOP=84; // místo nahoře pro hledání a tlačítka zoomu, karta klubu se pod ně nesmí schovat; delší karta se posouvá uvnitř
 const order={other:0,opp:1,own:2};
 CLUBS.slice().sort((a,b)=>order[a.typ]-order[b.typ]).forEach(c=>{
   const big=c.typ!=='other';
   markers[c.id]=L.circleMarker([c.lat,c.lng],{radius:big?9:6,color:c.typ==='own'?'#e0a400':'#ffffff',weight:c.typ==='own'?3:1.5,fillColor:COL[c.typ],fillOpacity:.95})
-    .bindPopup(()=>popup(c),{maxWidth:340}).bindTooltip(c.n,{direction:'top',offset:[0,-6]});
+    .bindPopup(p=>{p.getPopup().options.maxHeight=Math.max(90,map.getSize().y-PTOP-66);return popup(c)},{maxWidth:340,autoPanPaddingTopLeft:[8,PTOP],autoPanPaddingBottomRight:[8,8]}).bindTooltip(c.n,{direction:'top',offset:[0,-6]});
 });
 const inCtry=c=>c.typ==='own'||sel.has(c.cc);
 // kluby na stejném stadionu (do 150 m): body se na obrazovce rozestoupí, aby šly rozkliknout;
@@ -1711,9 +1712,11 @@ function spread(){const z=map.getZoom(),GAP=19;
     g.forEach((c,i)=>{const t=Math.PI+2*Math.PI*i/g.length;
       markers[c.id].setLatLng(apart?[c.lat,c.lng]:map.unproject(mid.add(L.point(R*Math.cos(t),R*Math.sin(t))),z))})})}
 map.on('zoomend',spread);
+// hlavička mění výšku podle textu, mapa si pak musí přepočítat velikost
+if(window.ResizeObserver)new ResizeObserver(()=>map.invalidateSize({pan:false})).observe(map.getContainer());
 const shown=c=>inCtry(c);
 function go(id){const c=CLUBS.find(x=>x.id===id);
-  map.setView([c.lat,c.lng],Math.max(map.getZoom(),11));markers[id].openPopup();}
+  map.setView([c.lat,c.lng],Math.max(map.getZoom(),11),{animate:false});markers[id].openPopup();}
 // filtr dojezdu – rozsah posuvníků podle vybraných zemí
 const rMin=document.getElementById('r-min'),rKm=document.getElementById('r-km');
 let MAXMIN=+rMin.max,MAXKM=+rKm.max;
